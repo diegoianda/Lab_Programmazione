@@ -566,3 +566,42 @@ events:
       Running the CXX compiler's linker: "/usr/bin/ld" "-v"
       GNU ld (GNU Binutils for Ubuntu) 2.42
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/local/share/cmake-3.30/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/local/share/cmake-3.30/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/local/share/cmake-3.30/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/usr/local/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/usr/local/lib/cmake/GTest/GTestConfig.cmake:29 (find_dependency)"
+      - "/usr/local/share/cmake-3.30/Modules/FindGTest.cmake:197 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
+    directories:
+      source: "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST"
+      binary: "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5f299/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5f299.dir/build.make CMakeFiles/cmTC_5f299.dir/build
+        gmake[1]: Entering directory '/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST'
+        Building C object CMakeFiles/cmTC_5f299.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -fdiagnostics-color=always -o CMakeFiles/cmTC_5f299.dir/src.c.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST/src.c
+        Linking C executable cmTC_5f299
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5f299.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5f299.dir/src.c.o -o cmTC_5f299
+        gmake[1]: Leaving directory '/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-yVKkST'
+        
+      exitCode: 0
+...

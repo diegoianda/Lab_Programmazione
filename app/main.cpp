@@ -1,25 +1,36 @@
-    #include <iostream>
+#include <fstream>
+#include <iostream>
+#include "ListaAttivita.h"
+#include "NcursesUI.h"
 
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 int main() {
-    // TIP Press <shortcut actionId="RenameElement"/> when your caret is at the
-    // <b>lang</b> variable name to see how CLion can help you rename it.
-    auto lang = "C++";
-    std::cout << "Hello and welcome to " << lang << "!\n";
-
-    for (int i = 1; i <= 5; i++) {
-        // TIP Press <shortcut actionId="Debug"/> to start debugging your code.
-        // We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/>
-        // breakpoint for you, but you can always add more by pressing
-        // <shortcut actionId="ToggleLineBreakpoint"/>.
-        std::cout << "i = " << i << std::endl;
+    // Crea (o azzera) il file di log nella cartella build
+    std::ofstream logFile("../build/log.txt", std::ios::trunc);
+    if (!logFile.is_open()) {
+        std::cerr << "Errore ad aprire il file di log\n";
+        return 1;
     }
+
+    // Salva e reindirizza cout e cerr sul file di log
+    std::streambuf* coutBuf = std::cout.rdbuf(); //stampa messaggio
+    std::streambuf* cerrBuf = std::cerr.rdbuf(); // stampa errore
+    std::cout.rdbuf(logFile.rdbuf());
+    std::cerr.rdbuf(logFile.rdbuf());
+
+    // Crea il contenitore e lo carica da disco
+    ListaAttivita lista;
+    lista.caricaDaFile("../attivita.txt");
+    // Avvia UI e ciclo utente
+    NcursesUI ui(lista);
+    ui.run();
+    // Salva modifiche
+    lista.salvaSuFile("../attivita.txt");
+
+    // Ripristina cout e cerr a video
+    std::cout.rdbuf(coutBuf);
+    std::cerr.rdbuf(cerrBuf);
+
+    logFile.close();
 
     return 0;
 }
-
-// TIP See CLion help at <a
-// href="https://www.jetbrains.com/help/clion/">jetbrains.com/help/clion/</a>.
-//  Also, you can try interactive lessons for CLion by selecting
-//  'Help | Learn IDE Features' from the main menu.
