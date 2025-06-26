@@ -1,0 +1,3 @@
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/Lab_informatica.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles/rebuild_cache.dir
