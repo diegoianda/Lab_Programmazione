@@ -1,16 +1,6 @@
 /usr/local/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica -B /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug
--- Configuring done (0.2s)
+-- Configuring done (0.3s)
 CMake Error at CMakeLists.txt:19 (add_executable):
-  Cannot find source file:
-
-    app/app_main.cpp
-
-  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
-  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
-  .f95 .f03 .hip .ispc
-
-
-CMake Error at CMakeLists.txt:29 (add_executable):
   Cannot find source file:
 
     src/ListaAttivita.cpp
