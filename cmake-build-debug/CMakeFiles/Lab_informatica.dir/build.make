@@ -69,31 +69,127 @@ include CMakeFiles/Lab_informatica.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/Lab_informatica.dir/flags.make
 
-CMakeFiles/Lab_informatica.dir/main.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
-CMakeFiles/Lab_informatica.dir/main.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/main.cpp
-CMakeFiles/Lab_informatica.dir/main.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Lab_informatica.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/main.cpp.o -MF CMakeFiles/Lab_informatica.dir/main.cpp.o.d -o CMakeFiles/Lab_informatica.dir/main.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/main.cpp
+CMakeFiles/Lab_informatica.dir/app/main.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/app/main.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/main.cpp
+CMakeFiles/Lab_informatica.dir/app/main.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Lab_informatica.dir/app/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/app/main.cpp.o -MF CMakeFiles/Lab_informatica.dir/app/main.cpp.o.d -o CMakeFiles/Lab_informatica.dir/app/main.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/main.cpp
 
-CMakeFiles/Lab_informatica.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/main.cpp > CMakeFiles/Lab_informatica.dir/main.cpp.i
+CMakeFiles/Lab_informatica.dir/app/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/app/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/main.cpp > CMakeFiles/Lab_informatica.dir/app/main.cpp.i
 
-CMakeFiles/Lab_informatica.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/main.cpp -o CMakeFiles/Lab_informatica.dir/main.cpp.s
+CMakeFiles/Lab_informatica.dir/app/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/app/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/main.cpp -o CMakeFiles/Lab_informatica.dir/app/main.cpp.s
+
+CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp
+CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o -MF CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o.d -o CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp
+
+CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp > CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.i
+
+CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp -o CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.s
+
+CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAtivita.cpp
+CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o -MF CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o.d -o CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAtivita.cpp
+
+CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAtivita.cpp > CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.i
+
+CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAtivita.cpp -o CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.s
+
+CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp
+CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o -MF CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o.d -o CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp
+
+CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp > CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.i
+
+CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp -o CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.s
+
+CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/main_gtest.cpp
+CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o -MF CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o.d -o CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/main_gtest.cpp
+
+CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/main_gtest.cpp > CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.i
+
+CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/main_gtest.cpp -o CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.s
+
+CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_Attivita.cpp
+CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o -MF CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o.d -o CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_Attivita.cpp
+
+CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_Attivita.cpp > CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.i
+
+CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_Attivita.cpp -o CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.s
+
+CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o: CMakeFiles/Lab_informatica.dir/flags.make
+CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_ListaAttivita.cpp
+CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o: CMakeFiles/Lab_informatica.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o -MF CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o.d -o CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_ListaAttivita.cpp
+
+CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_ListaAttivita.cpp > CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.i
+
+CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_ListaAttivita.cpp -o CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.s
 
 # Object files for target Lab_informatica
 Lab_informatica_OBJECTS = \
-"CMakeFiles/Lab_informatica.dir/main.cpp.o"
+"CMakeFiles/Lab_informatica.dir/app/main.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o" \
+"CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o"
 
 # External object files for target Lab_informatica
 Lab_informatica_EXTERNAL_OBJECTS =
 
-Lab_informatica: CMakeFiles/Lab_informatica.dir/main.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/app/main.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o
+Lab_informatica: CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o
 Lab_informatica: CMakeFiles/Lab_informatica.dir/build.make
 Lab_informatica: CMakeFiles/Lab_informatica.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable Lab_informatica"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable Lab_informatica"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Lab_informatica.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

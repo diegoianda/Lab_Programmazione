@@ -81,12 +81,12 @@ clean: CMakeFiles/Lab_informatica.dir/clean
 CMakeFiles/Lab_informatica.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=1,2 "Built target Lab_informatica"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target Lab_informatica"
 .PHONY : CMakeFiles/Lab_informatica.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Lab_informatica.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Lab_informatica.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/Lab_informatica.dir/rule

@@ -129,29 +129,173 @@ Lab_informatica/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/build
 .PHONY : Lab_informatica/fast
 
-main.o: main.cpp.o
-.PHONY : main.o
+app/main.o: app/main.cpp.o
+.PHONY : app/main.o
 
 # target to build an object file
-main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/main.cpp.o
-.PHONY : main.cpp.o
+app/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/app/main.cpp.o
+.PHONY : app/main.cpp.o
 
-main.i: main.cpp.i
-.PHONY : main.i
+app/main.i: app/main.cpp.i
+.PHONY : app/main.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/main.cpp.i
-.PHONY : main.cpp.i
+app/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/app/main.cpp.i
+.PHONY : app/main.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+app/main.s: app/main.cpp.s
+.PHONY : app/main.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/main.cpp.s
-.PHONY : main.cpp.s
+app/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/app/main.cpp.s
+.PHONY : app/main.cpp.s
+
+src/Attivita.o: src/Attivita.cpp.o
+.PHONY : src/Attivita.o
+
+# target to build an object file
+src/Attivita.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.o
+.PHONY : src/Attivita.cpp.o
+
+src/Attivita.i: src/Attivita.cpp.i
+.PHONY : src/Attivita.i
+
+# target to preprocess a source file
+src/Attivita.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.i
+.PHONY : src/Attivita.cpp.i
+
+src/Attivita.s: src/Attivita.cpp.s
+.PHONY : src/Attivita.s
+
+# target to generate assembly for a file
+src/Attivita.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/Attivita.cpp.s
+.PHONY : src/Attivita.cpp.s
+
+src/ListaAtivita.o: src/ListaAtivita.cpp.o
+.PHONY : src/ListaAtivita.o
+
+# target to build an object file
+src/ListaAtivita.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.o
+.PHONY : src/ListaAtivita.cpp.o
+
+src/ListaAtivita.i: src/ListaAtivita.cpp.i
+.PHONY : src/ListaAtivita.i
+
+# target to preprocess a source file
+src/ListaAtivita.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.i
+.PHONY : src/ListaAtivita.cpp.i
+
+src/ListaAtivita.s: src/ListaAtivita.cpp.s
+.PHONY : src/ListaAtivita.s
+
+# target to generate assembly for a file
+src/ListaAtivita.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/ListaAtivita.cpp.s
+.PHONY : src/ListaAtivita.cpp.s
+
+src/NcursesUI.o: src/NcursesUI.cpp.o
+.PHONY : src/NcursesUI.o
+
+# target to build an object file
+src/NcursesUI.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.o
+.PHONY : src/NcursesUI.cpp.o
+
+src/NcursesUI.i: src/NcursesUI.cpp.i
+.PHONY : src/NcursesUI.i
+
+# target to preprocess a source file
+src/NcursesUI.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.i
+.PHONY : src/NcursesUI.cpp.i
+
+src/NcursesUI.s: src/NcursesUI.cpp.s
+.PHONY : src/NcursesUI.s
+
+# target to generate assembly for a file
+src/NcursesUI.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/src/NcursesUI.cpp.s
+.PHONY : src/NcursesUI.cpp.s
+
+test/main_gtest.o: test/main_gtest.cpp.o
+.PHONY : test/main_gtest.o
+
+# target to build an object file
+test/main_gtest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.o
+.PHONY : test/main_gtest.cpp.o
+
+test/main_gtest.i: test/main_gtest.cpp.i
+.PHONY : test/main_gtest.i
+
+# target to preprocess a source file
+test/main_gtest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.i
+.PHONY : test/main_gtest.cpp.i
+
+test/main_gtest.s: test/main_gtest.cpp.s
+.PHONY : test/main_gtest.s
+
+# target to generate assembly for a file
+test/main_gtest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/main_gtest.cpp.s
+.PHONY : test/main_gtest.cpp.s
+
+test/test_Attivita.o: test/test_Attivita.cpp.o
+.PHONY : test/test_Attivita.o
+
+# target to build an object file
+test/test_Attivita.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.o
+.PHONY : test/test_Attivita.cpp.o
+
+test/test_Attivita.i: test/test_Attivita.cpp.i
+.PHONY : test/test_Attivita.i
+
+# target to preprocess a source file
+test/test_Attivita.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.i
+.PHONY : test/test_Attivita.cpp.i
+
+test/test_Attivita.s: test/test_Attivita.cpp.s
+.PHONY : test/test_Attivita.s
+
+# target to generate assembly for a file
+test/test_Attivita.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_Attivita.cpp.s
+.PHONY : test/test_Attivita.cpp.s
+
+test/test_ListaAttivita.o: test/test_ListaAttivita.cpp.o
+.PHONY : test/test_ListaAttivita.o
+
+# target to build an object file
+test/test_ListaAttivita.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.o
+.PHONY : test/test_ListaAttivita.cpp.o
+
+test/test_ListaAttivita.i: test/test_ListaAttivita.cpp.i
+.PHONY : test/test_ListaAttivita.i
+
+# target to preprocess a source file
+test/test_ListaAttivita.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.i
+.PHONY : test/test_ListaAttivita.cpp.i
+
+test/test_ListaAttivita.s: test/test_ListaAttivita.cpp.s
+.PHONY : test/test_ListaAttivita.s
+
+# target to generate assembly for a file
+test/test_ListaAttivita.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/test/test_ListaAttivita.cpp.s
+.PHONY : test/test_ListaAttivita.cpp.s
 
 # Help Target
 help:
@@ -162,9 +306,27 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... Lab_informatica"
-	@echo "... main.o"
-	@echo "... main.i"
-	@echo "... main.s"
+	@echo "... app/main.o"
+	@echo "... app/main.i"
+	@echo "... app/main.s"
+	@echo "... src/Attivita.o"
+	@echo "... src/Attivita.i"
+	@echo "... src/Attivita.s"
+	@echo "... src/ListaAtivita.o"
+	@echo "... src/ListaAtivita.i"
+	@echo "... src/ListaAtivita.s"
+	@echo "... src/NcursesUI.o"
+	@echo "... src/NcursesUI.i"
+	@echo "... src/NcursesUI.s"
+	@echo "... test/main_gtest.o"
+	@echo "... test/main_gtest.i"
+	@echo "... test/main_gtest.s"
+	@echo "... test/test_Attivita.o"
+	@echo "... test/test_Attivita.i"
+	@echo "... test/test_Attivita.s"
+	@echo "... test/test_ListaAttivita.o"
+	@echo "... test/test_ListaAttivita.i"
+	@echo "... test/test_ListaAttivita.s"
 .PHONY : help
 
 
