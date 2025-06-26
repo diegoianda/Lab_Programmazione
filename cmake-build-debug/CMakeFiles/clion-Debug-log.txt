@@ -1,7 +1,5 @@
 /usr/local/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica -B /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug
--- Found GTest: /usr/local/lib/cmake/GTest/GTestConfig.cmake (found version "1.16.0")
--- Found Curses: /usr/lib/x86_64-linux-gnu/libcurses.so
--- Configuring done (2.1s)
+-- Configuring done (0.2s)
 CMake Error at CMakeLists.txt:19 (add_executable):
   Cannot find source file:
 
