@@ -9,7 +9,7 @@
 
 class ListaAttivita {
 private:
-    std::vector<Attivita> lista;
+    std::vector<Attivita> lista; // vector ti tipi attività
 
 public:
     void aggiungi(const std::string& descrizione);

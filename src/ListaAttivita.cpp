@@ -4,18 +4,18 @@
 // Aggiunge una nuova attività con la descrizione specificata
 void ListaAttivita::aggiungi(const std::string& descrizione) {
     lista.emplace_back(descrizione);
-}
+}// crea oggetto e lo inserisce alla fine
 
 // Segna come completata l'attività all'indice specificato, se valido
 void ListaAttivita::completa(int index) {
-    if (index >= 0 && index < (int)lista.size()) {
+    if (index >= 0 && index < lista.size()) {
         lista[index].setCompletata(true);
     }
-}
+}// controlla limiti e chiama metodo classe attività
 
 // Restituisce il numero di attività nella lista
 int ListaAttivita::size() const {
-    return (int)lista.size();
+    return lista.size();
 }
 
 // Restituisce l'attività all'indice dato (at controlla i limiti)
@@ -26,17 +26,20 @@ const Attivita& ListaAttivita::get(int index) const {
 // Carica la lista attività da un file (formato: 0/1 + spazio + descrizione)
 bool ListaAttivita::caricaDaFile(const std::string& filename) {
     lista.clear();             // svuota lista prima di caricare
+    //apertura file
     std::ifstream in(filename);
     if (!in.is_open()) return false;
 
     std::string line;
-    while (std::getline(in, line)) {
-        if (line.empty()) continue;
+    while (std::getline(in, line)) { //legge righe file
+        if (line.empty()) continue; // controllo su righe vuote
+        //continue salta tutto il codice rimanente nel corpo del ciclo per l’iterazione corrente.
         bool completed = false;
         // Controlla se la riga inizia con '1 ' (completata) o '0 ' (non completata)
         if (line[0] == '1' && line.size() > 2) {
             completed = true;
             line = line.substr(2);  // rimuove il prefisso "1 "
+            // prende sottostringa da pos 2 in poi,
         } else if (line[0] == '0' && line.size() > 2) {
             completed = false;
             line = line.substr(2);  // rimuove il prefisso "0 "
@@ -51,7 +54,7 @@ bool ListaAttivita::caricaDaFile(const std::string& filename) {
 
 // Salva la lista attività su file nel formato 0/1 + spazio + descrizione
 bool ListaAttivita::salvaSuFile(const std::string& filename) {
-    std::ofstream out(filename);
+    std::ofstream out(filename); // apre/crea il file in scrittura
     if (!out.is_open()) return false;
     for (const auto& a : lista) {
         out << (a.isCompletata() ? '1' : '0') << " " << a.getDescrizione() << "\n";

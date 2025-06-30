@@ -49,63 +49,67 @@ std::string NcursesUI::chiediInput(const char* prompt) const {
 
 
 // Ciclo principale dell’interfaccia testuale
-void NcursesUI::run() {
-    initscr();     // Inizializza ncurses
-    cbreak();      // Modalità "char per char"
-    noecho();      // Non mostra i caratteri digitati
-    keypad(stdscr, TRUE); // Abilita frecce e tasti speciali
+    void NcursesUI::run() {
+        initscr();     // Inizializza ncurses/ apre schermata
+        cbreak();      // Modalità "char per char", input viene preso subito
+        noecho();      // Non mostra i caratteri digitati
+        keypad(stdscr, TRUE); // Abilita frecce e tasti speciali
 
-    bool running = true;
-    const std::string nomeFile = "attivita.txt";
+        bool running = true;
+        const std::string nomeFile = "attivita.txt";
 
-    while (running) {
-        mostraLista(); // Mostra lista e comandi
+        while (running) {
+            mostraLista(); // Mostra lista e comandi
 
-        int ch = getch(); // Aspetta un tasto
-        switch (ch) {
-            case '1': { // Aggiungi attività
-                std::string descrizione = chiediInput("Inserisci descrizione nuova attività: ");
-                if (!descrizione.empty()) {
-                    lista.aggiungi(descrizione);
-                }
-                break;
-            }
-            case '2': { // Completa attività
-                std::string sidx = chiediInput("Numero attività da completare: ");
-                int idx = std::stoi(sidx) - 1;
-                lista.completa(idx);
-                break;
-            }
-            case '3': { // Modifica attività
-                std::string sidx = chiediInput("Numero attività da modificare: ");
-                int idx = std::stoi(sidx) - 1;
-                if (idx < 0 || idx >= lista.size()) break;
-
-                // Chiede il tipo di modifica
-                std::string op = chiediInput("Modifica (d) descrizione, (c) stato completato, altro per annulla: ");
-                if (op == "d" || op == "D") {
-                    std::string nuovaDesc = chiediInput("Nuova descrizione: ");
-                    if (!nuovaDesc.empty()) {
-                        lista.modificaDescrizione(idx, nuovaDesc); // Usa metodo apposito
+            int ch = getch(); // Aspetta un tasto
+            switch (ch) {
+                case '1': { // Aggiungi attività
+                    std::string descrizione = chiediInput("Inserisci descrizione nuova attività: ");
+                    if (!descrizione.empty()) {
+                        lista.aggiungi(descrizione);
                     }
-                } else if (op == "c" || op == "C") {
-                    bool attuale = lista.get(idx).isCompletata();
-                    lista.setCompletata(idx, !attuale); // Inverte lo stato completato
+                    break;
                 }
-                break;
-            }
-            case '4': { // Elimina attività
-                std::string sidx = chiediInput("Numero attività da eliminare: ");
-                int idx = std::stoi(sidx) - 1;
-                lista.rimuovi(idx);
-                break;
-            }
-            case '5': { // Esce dal programma
-                running = false;
-                break;
+                case '2': { // Completa attività
+                    std::string sidx = chiediInput("Numero attività da completare: ");
+                    int idx = std::stoi(sidx) - 1;
+                    //  std::stoi() (string to int) converte stringa sidx in un numero intero
+                    // Sottrae 1 perché le attività nella lista sono indicizzate a partire da 0,
+                    // mentre l’utente inserisce numeri da 1
+                    lista.completa(idx); // setta a true
+                    break;
+
+                }
+                case '3': { // Modifica attività
+                    std::string sidx = chiediInput("Numero attività da modificare: ");
+                    int idx = std::stoi(sidx) - 1;
+                    if (idx < 0 || idx >= lista.size()) break;
+
+                    // Chiede il tipo di modifica
+                    std::string op = chiediInput("Modifica (d) descrizione, (c) stato completato, altro per annulla: ");
+                    if (op == "d" || op == "D") {
+                        std::string nuovaDesc = chiediInput("Nuova descrizione: ");
+                        if (!nuovaDesc.empty()) {
+                            lista.modificaDescrizione(idx, nuovaDesc); // Usa metodo apposito
+                        }
+                    } else if (op == "c" || op == "C") {
+                        bool attuale = lista.get(idx).isCompletata();
+                        lista.setCompletata(idx, !attuale); // Inverte lo stato completato
+                    }
+                    break;
+                }
+                case '4': { // Elimina attività
+                    std::string sidx = chiediInput("Numero attività da eliminare: ");
+                    int idx = std::stoi(sidx) - 1;
+                    lista.rimuovi(idx);
+                    break;
+                }
+                case '5': { // Esce dal programma
+                    running = false;
+                    break;
+                }
             }
         }
-    }
 
     lista.salvaSuFile(nomeFile); // Salva lista prima di uscire
     endwin(); // Chiude ncurses
