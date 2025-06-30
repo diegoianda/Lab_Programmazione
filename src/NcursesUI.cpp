@@ -93,7 +93,7 @@ std::string NcursesUI::chiediInput(const char* prompt) const {
                             lista.modificaDescrizione(idx, nuovaDesc); // Usa metodo apposito
                         }
                     } else if (op == "c" || op == "C") {
-                        bool attuale = lista.get(idx).isCompletata();
+                        bool attuale = lista.get(idx).isCompletata(); // prende lo stato attuale
                         lista.setCompletata(idx, !attuale); // Inverte lo stato completato
                     }
                     break;
