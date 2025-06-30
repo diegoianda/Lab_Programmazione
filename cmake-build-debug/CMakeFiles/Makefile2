@@ -63,7 +63,8 @@ CMAKE_BINARY_DIR = /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-bui
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/Lab_informatica.dir/all
+all: CMakeFiles/todo.dir/all
+all: CMakeFiles/maintest.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -71,34 +72,61 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/Lab_informatica.dir/clean
+clean: CMakeFiles/todo.dir/clean
+clean: CMakeFiles/maintest.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/Lab_informatica.dir
+# Target rules for target CMakeFiles/todo.dir
 
 # All Build rule for target.
-CMakeFiles/Lab_informatica.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target Lab_informatica"
-.PHONY : CMakeFiles/Lab_informatica.dir/all
+CMakeFiles/todo.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=8,9,10,11,12 "Built target todo"
+.PHONY : CMakeFiles/todo.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/Lab_informatica.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 8
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Lab_informatica.dir/all
+CMakeFiles/todo.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/todo.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 0
-.PHONY : CMakeFiles/Lab_informatica.dir/rule
+.PHONY : CMakeFiles/todo.dir/rule
 
 # Convenience name for target.
-Lab_informatica: CMakeFiles/Lab_informatica.dir/rule
-.PHONY : Lab_informatica
+todo: CMakeFiles/todo.dir/rule
+.PHONY : todo
 
 # clean rule for target.
-CMakeFiles/Lab_informatica.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Lab_informatica.dir/build.make CMakeFiles/Lab_informatica.dir/clean
-.PHONY : CMakeFiles/Lab_informatica.dir/clean
+CMakeFiles/todo.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/clean
+.PHONY : CMakeFiles/todo.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/maintest.dir
+
+# All Build rule for target.
+CMakeFiles/maintest.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maintest.dir/build.make CMakeFiles/maintest.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maintest.dir/build.make CMakeFiles/maintest.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target maintest"
+.PHONY : CMakeFiles/maintest.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/maintest.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 7
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/maintest.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/cmake-build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/maintest.dir/rule
+
+# Convenience name for target.
+maintest: CMakeFiles/maintest.dir/rule
+.PHONY : maintest
+
+# clean rule for target.
+CMakeFiles/maintest.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maintest.dir/build.make CMakeFiles/maintest.dir/clean
+.PHONY : CMakeFiles/maintest.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

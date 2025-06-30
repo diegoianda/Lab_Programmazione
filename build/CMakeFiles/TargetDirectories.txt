@@ -1,0 +1,5 @@
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles/todo.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles/maintest.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles/test.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles/rebuild_cache.dir

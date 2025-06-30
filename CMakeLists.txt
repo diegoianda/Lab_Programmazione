@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(TodoApp)
+project(Lab_programmazione)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
