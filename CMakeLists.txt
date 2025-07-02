@@ -17,7 +17,7 @@ include_directories(app)
 
 # Eseguibile principale todo
 add_executable(todo
-        app/main.cpp
+        src/main.cpp
         src/Attivita.cpp
         src/ListaAttivita.cpp
         src/NcursesUI.cpp

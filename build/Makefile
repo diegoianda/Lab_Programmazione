@@ -152,30 +152,6 @@ maintest/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/maintest.dir/build.make CMakeFiles/maintest.dir/build
 .PHONY : maintest/fast
 
-app/app_main.o: app/app_main.cpp.o
-.PHONY : app/app_main.o
-
-# target to build an object file
-app/app_main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/app/app_main.cpp.o
-.PHONY : app/app_main.cpp.o
-
-app/app_main.i: app/app_main.cpp.i
-.PHONY : app/app_main.i
-
-# target to preprocess a source file
-app/app_main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/app/app_main.cpp.i
-.PHONY : app/app_main.cpp.i
-
-app/app_main.s: app/app_main.cpp.s
-.PHONY : app/app_main.s
-
-# target to generate assembly for a file
-app/app_main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/app/app_main.cpp.s
-.PHONY : app/app_main.cpp.s
-
 src/Attivita.o: src/Attivita.cpp.o
 .PHONY : src/Attivita.o
 
@@ -256,6 +232,30 @@ src/NcursesUI.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/src/NcursesUI.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/maintest.dir/build.make CMakeFiles/maintest.dir/src/NcursesUI.cpp.s
 .PHONY : src/NcursesUI.cpp.s
+
+src/main.o: src/main.cpp.o
+.PHONY : src/main.o
+
+# target to build an object file
+src/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/src/main.cpp.o
+.PHONY : src/main.cpp.o
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/todo.dir/build.make CMakeFiles/todo.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 test/main_gtest.o: test/main_gtest.cpp.o
 .PHONY : test/main_gtest.o
@@ -340,9 +340,6 @@ help:
 	@echo "... test"
 	@echo "... maintest"
 	@echo "... todo"
-	@echo "... app/app_main.o"
-	@echo "... app/app_main.i"
-	@echo "... app/app_main.s"
 	@echo "... src/Attivita.o"
 	@echo "... src/Attivita.i"
 	@echo "... src/Attivita.s"
@@ -352,6 +349,9 @@ help:
 	@echo "... src/NcursesUI.o"
 	@echo "... src/NcursesUI.i"
 	@echo "... src/NcursesUI.s"
+	@echo "... src/main.o"
+	@echo "... src/main.i"
+	@echo "... src/main.s"
 	@echo "... test/main_gtest.o"
 	@echo "... test/main_gtest.i"
 	@echo "... test/main_gtest.s"

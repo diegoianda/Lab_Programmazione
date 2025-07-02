@@ -69,19 +69,19 @@ include CMakeFiles/todo.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/todo.dir/flags.make
 
-CMakeFiles/todo.dir/app/app_main.cpp.o: CMakeFiles/todo.dir/flags.make
-CMakeFiles/todo.dir/app/app_main.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/app_main.cpp
-CMakeFiles/todo.dir/app/app_main.cpp.o: CMakeFiles/todo.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/todo.dir/app/app_main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/todo.dir/app/app_main.cpp.o -MF CMakeFiles/todo.dir/app/app_main.cpp.o.d -o CMakeFiles/todo.dir/app/app_main.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/app_main.cpp
+CMakeFiles/todo.dir/src/main.cpp.o: CMakeFiles/todo.dir/flags.make
+CMakeFiles/todo.dir/src/main.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp
+CMakeFiles/todo.dir/src/main.cpp.o: CMakeFiles/todo.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/todo.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/todo.dir/src/main.cpp.o -MF CMakeFiles/todo.dir/src/main.cpp.o.d -o CMakeFiles/todo.dir/src/main.cpp.o -c /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp
 
-CMakeFiles/todo.dir/app/app_main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/todo.dir/app/app_main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/app_main.cpp > CMakeFiles/todo.dir/app/app_main.cpp.i
+CMakeFiles/todo.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/todo.dir/src/main.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp > CMakeFiles/todo.dir/src/main.cpp.i
 
-CMakeFiles/todo.dir/app/app_main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/todo.dir/app/app_main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/app/app_main.cpp -o CMakeFiles/todo.dir/app/app_main.cpp.s
+CMakeFiles/todo.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/todo.dir/src/main.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp -o CMakeFiles/todo.dir/src/main.cpp.s
 
 CMakeFiles/todo.dir/src/Attivita.cpp.o: CMakeFiles/todo.dir/flags.make
 CMakeFiles/todo.dir/src/Attivita.cpp.o: /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp
@@ -127,7 +127,7 @@ CMakeFiles/todo.dir/src/NcursesUI.cpp.s: cmake_force
 
 # Object files for target todo
 todo_OBJECTS = \
-"CMakeFiles/todo.dir/app/app_main.cpp.o" \
+"CMakeFiles/todo.dir/src/main.cpp.o" \
 "CMakeFiles/todo.dir/src/Attivita.cpp.o" \
 "CMakeFiles/todo.dir/src/ListaAttivita.cpp.o" \
 "CMakeFiles/todo.dir/src/NcursesUI.cpp.o"
@@ -135,7 +135,7 @@ todo_OBJECTS = \
 # External object files for target todo
 todo_EXTERNAL_OBJECTS =
 
-todo: CMakeFiles/todo.dir/app/app_main.cpp.o
+todo: CMakeFiles/todo.dir/src/main.cpp.o
 todo: CMakeFiles/todo.dir/src/Attivita.cpp.o
 todo: CMakeFiles/todo.dir/src/ListaAttivita.cpp.o
 todo: CMakeFiles/todo.dir/src/NcursesUI.cpp.o
