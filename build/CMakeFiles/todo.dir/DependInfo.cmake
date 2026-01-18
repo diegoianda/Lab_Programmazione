@@ -8,10 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp" "CMakeFiles/todo.dir/src/Attivita.cpp.o" "gcc" "CMakeFiles/todo.dir/src/Attivita.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.cpp" "CMakeFiles/todo.dir/src/ListaAttivita.cpp.o" "gcc" "CMakeFiles/todo.dir/src/ListaAttivita.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp" "CMakeFiles/todo.dir/src/NcursesUI.cpp.o" "gcc" "CMakeFiles/todo.dir/src/NcursesUI.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp" "CMakeFiles/todo.dir/src/main.cpp.o" "gcc" "CMakeFiles/todo.dir/src/main.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.cpp" "CMakeFiles/todo.dir/src/Attivita.cpp.o" "gcc" "CMakeFiles/todo.dir/src/Attivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.cpp" "CMakeFiles/todo.dir/src/ListaAttivita.cpp.o" "gcc" "CMakeFiles/todo.dir/src/ListaAttivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/NcursesUI.cpp" "CMakeFiles/todo.dir/src/NcursesUI.cpp.o" "gcc" "CMakeFiles/todo.dir/src/NcursesUI.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/main.cpp" "CMakeFiles/todo.dir/src/main.cpp.o" "gcc" "CMakeFiles/todo.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

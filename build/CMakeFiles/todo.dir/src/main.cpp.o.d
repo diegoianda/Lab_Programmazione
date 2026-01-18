@@ -1,5 +1,5 @@
 CMakeFiles/todo.dir/src/main.cpp.o: \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/main.cpp \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/main.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/fstream \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -153,10 +153,10 @@ CMakeFiles/todo.dir/src/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
  /usr/include/c++/13/bits/fstream.tcc /usr/include/c++/13/iostream \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.h \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.h
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/NcursesUI.h

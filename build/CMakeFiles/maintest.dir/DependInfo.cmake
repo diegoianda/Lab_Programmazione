@@ -8,12 +8,12 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp" "CMakeFiles/maintest.dir/src/Attivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/Attivita.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.cpp" "CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp" "CMakeFiles/maintest.dir/src/NcursesUI.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/NcursesUI.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/main_gtest.cpp" "CMakeFiles/maintest.dir/test/main_gtest.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/main_gtest.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_Attivita.cpp" "CMakeFiles/maintest.dir/test/test_Attivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/test_Attivita.cpp.o.d"
-  "/mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/test/test_ListaAttivita.cpp" "CMakeFiles/maintest.dir/test/test_ListaAttivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/test_ListaAttivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.cpp" "CMakeFiles/maintest.dir/src/Attivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/Attivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.cpp" "CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/NcursesUI.cpp" "CMakeFiles/maintest.dir/src/NcursesUI.cpp.o" "gcc" "CMakeFiles/maintest.dir/src/NcursesUI.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/test/main_gtest.cpp" "CMakeFiles/maintest.dir/test/main_gtest.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/main_gtest.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/test/test_Attivita.cpp" "CMakeFiles/maintest.dir/test/test_Attivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/test_Attivita.cpp.o.d"
+  "/mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/test/test_ListaAttivita.cpp" "CMakeFiles/maintest.dir/test/test_ListaAttivita.cpp.o" "gcc" "CMakeFiles/maintest.dir/test/test_ListaAttivita.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -1,7 +1,7 @@
 CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o: \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.cpp \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -119,7 +119,7 @@ CMakeFiles/maintest.dir/src/ListaAttivita.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.h \
  /usr/include/c++/13/fstream /usr/include/c++/13/istream \
  /usr/include/c++/13/ios /usr/include/c++/13/exception \
  /usr/include/c++/13/bits/exception_ptr.h \

@@ -1,7 +1,7 @@
 CMakeFiles/todo.dir/src/Attivita.cpp.o: \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.cpp \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

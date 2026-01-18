@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/todo.dir/src/main.cpp.o CMakeFiles/todo.dir/src/Attivita.cpp.o CMakeFiles/todo.dir/src/ListaAttivita.cpp.o CMakeFiles/todo.dir/src/NcursesUI.cpp.o -o todo  -lcurses /usr/lib/x86_64-linux-gnu/libform.so
+/usr/bin/c++ CMakeFiles/todo.dir/src/main.cpp.o CMakeFiles/todo.dir/src/Attivita.cpp.o CMakeFiles/todo.dir/src/ListaAttivita.cpp.o CMakeFiles/todo.dir/src/NcursesUI.cpp.o -o todo  -lcurses /usr/lib/x86_64-linux-gnu/libform.so 

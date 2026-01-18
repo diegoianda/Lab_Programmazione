@@ -1,8 +1,8 @@
 CMakeFiles/todo.dir/src/NcursesUI.cpp.o: \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.cpp \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/NcursesUI.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/NcursesUI.h \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/ListaAttivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/NcursesUI.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/ListaAttivita.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -120,7 +120,7 @@ CMakeFiles/todo.dir/src/NcursesUI.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /mnt/c/Users/franc/OneDrive/Desktop/Lab_informatica/src/Attivita.h \
+ /mnt/c/Users/Lenovo/Downloads/ianda/Lab_informatica/src/Attivita.h \
  /usr/include/curses.h /usr/include/ncurses_dll.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
